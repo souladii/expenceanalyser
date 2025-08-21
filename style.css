@@ -1,0 +1,103 @@
+/* Reset & Box Model */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f4f0;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.recipe-card {
+  background: #fff;
+  max-width: 600px;
+  width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+/* Header & Image */
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+.meta {
+  color: #777;
+  margin-bottom: 20px;
+}
+.recipe-img {
+  width: 100%;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+/* Controls */
+.controls button {
+  margin-right: 10px;
+  padding: 8px 12px;
+  border: none;
+  background: #6a5acd;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.controls button:hover {
+  background: #5a4bbc;
+}
+
+/* Content Sections */
+.hidden {
+  display: none;
+}
+.content {
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+.content h2 {
+  margin-bottom: 10px;
+}
+
+/* Ingredient Hover Effect */
+#ingredients li:hover {
+  color: #6a5acd;
+  transform: translateX(5px);
+  transition: transform 0.2s, color 0.2s;
+}
+
+/* Progress Bar */
+.progress {
+  background: #e0e0e0;
+  border-radius: 6px;
+  height: 10px;
+  margin: 20px 0;
+}
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #6a5acd;
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .recipe-card {
+    padding: 15px;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+  .controls button {
+    margin-bottom: 10px;
+    width: 100%;
+  }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Recipe Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="recipe-card">
+    <header>
+      <h1>Chocolate Cake</h1>
+      <div class="meta">
+        <span>Prep Time: 45 mins</span> | <span>Serves: 8</span>
+      </div>
+    </header>
+    <img src="chocolate-cake.jpg" alt="Chocolate Cake" class="recipe-img" />
+    <div class="controls">
+      <button id="toggle-ingredients">Show Ingredients</button>
+      <button id="toggle-steps">Show Steps</button>
+      <button id="start-cooking">Start Cooking</button>
+    </div>
+    <section id="ingredients" class="content hidden">
+      <h2>Ingredients</h2>
+      <ul>
+        <li>Sugar – 1 cup</li>
+        <li>Flour – 2 cups</li>
+        <li>Cocoa powder – 3/4 cup</li>
+        <!-- ... -->
+      </ul>
+    </section>
+    <section id="steps" class="content hidden">
+      <h2>Steps</h2>
+      <ol>
+        <li>Preheat oven to 350°F (175°C).</li>
+        <li>Mix dry ingredients.</li>
+        <li>Add wet ingredients and mix.</li>
+        <li>Bake for 30 mins.</li>
+      </ol>
+      <div class="progress">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <button id="next-step" class="hidden">Next Step</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
